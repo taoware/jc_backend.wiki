@@ -1,0 +1,32 @@
+# user接口
+
+注册:(post请求)   
+	http://vps1.taoware.com:8080/jc/users   
+	示例:   
+	{   
+	  "name":"朗多",   
+	  "gender":"男",   
+	  "category":"供应商",   
+	  "position":"店长",   
+	  "location":"上海市-上海市-徐汇区",   
+	  "address":"乐山路33号",   
+	  "mobile":"18616949999",   
+	  "plainPassword":"123456a",   
+	  "notes":"这里是备注这里是备注这里是备注"   
+	}   
+登录:(get请求)   
+	http://vps1.taoware.com:8080/jc/users/login?mobile=18616949668&plainPassword=123456a   
+上传头像(修改头像)(post请求)   
+	http://vps1.taoware.com:8080/jc/users/avatar/1   
+	1为用户id   
+查询指定id用户:(get请求)   
+	http://vps1.taoware.com:8080/jc/users/id?id=1   
+通过id数列查询用户:(get请求)   
+	http://vps1.taoware.com:8080/jc/users/ids?ids=1,2,3   
+修改用户密码:(post请求)   
+	http://vps1.taoware.com:8080/jc/users/password/1   
+	示例:   
+		{   
+		  "oldPassword":"123456a",   
+		  "password":"123456abc"   
+		}   
