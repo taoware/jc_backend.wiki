@@ -9,5 +9,6 @@ http://vps1.taoware.com:8080/jc/square/2/3
 http://vps1.taoware.com:8080/jc/square/168    
 根据userId查找广场(get请求)   
 http://vps1.taoware.com:8080/jc/square/userId/1   
-上传广场图片   
+上传广场图片(参数:file)   
 http://vps1.taoware.com:8080/jc/upload/large/square/173   
+
