@@ -216,3 +216,38 @@ Cache-Control: no-cache
     ]
 }
 ```
+###上传咨询图片
+上传该咨询的大图(195为该条咨询的id)   
+http://vps1.taoware.com:8080/jc/upload/large/news/195   
+```
+POST /jc/upload/large/news/195 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="d10a59c30ffb76cc283da8bca2b9acd7.jpg"
+Content-Type: image/jpeg
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+上传该咨询的缩略图(195为该条咨询的id)   
+http://vps1.taoware.com:8080/jc/upload/small/news/195   
+```
+POST /jc/upload/small/news/195 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="d10a59c30ffb76cc283da8bca2b9acd7.jpg"
+Content-Type: image/jpeg
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+返回:
+```json
+{
+    "fileId": 202,
+    "photoDescription": null,
+    "thumbnailUrl": null,
+    "url": "news/195/1429079076480.jpg"
+}
+```
