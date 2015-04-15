@@ -166,3 +166,39 @@ Cache-Control: no-cache
     ]
 }
 ```
+###上传广场图片
+上传该广场的大图   
+http://vps1.taoware.com:8080/jc/upload/large/square/184
+```
+POST /jc/upload/large/square/184 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="cb0802ada8b848e3fb2183d1b99d8ab8.jpg"
+Content-Type: image/jpeg
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+上传该广场的缩略图    
+http://vps1.taoware.com:8080/jc/upload/small/square/184
+```
+POST /jc/upload/small/square/184 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="cb0802ada8b848e3fb2183d1b99d8ab8.jpg"
+Content-Type: image/jpeg
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+返回:
+```json
+{
+    "fileId": 204,
+    "photoDescription": null,
+    "thumbnailUrl": null,
+    "url": "square/184/1429079513575.jpg"
+}
+```
