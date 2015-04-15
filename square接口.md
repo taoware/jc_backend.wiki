@@ -1,14 +1,168 @@
-列出所有广场(get请求)   
-http://vps1.taoware.com:8080/jc/square   
-新建广场信息(post请求)   (2为userId3为unitId)   
-http://vps1.taoware.com:8080/jc/square/2/3   
-	例子: {   
-		"information":"这里是广场信息这里是广场信息大甩卖三折起."	 
-}     
-根据id查找广场(get请求)   
-http://vps1.taoware.com:8080/jc/square/168    
-根据userId查找广场(get请求)   
-http://vps1.taoware.com:8080/jc/square/userId/1   
-上传广场图片(参数:file)   
-http://vps1.taoware.com:8080/jc/upload/large/square/173   
-
+###新建广场(/{userId}/{unitId})
+http://vps1.taoware.com:8080/jc/square/2/3
+```
+POST /jc/square/2/3 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+```json
+{ "information":"就是这么任性的打折."	}
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
+###查询所有广场信息
+http://vps1.taoware.com:8080/jc/square
+```
+GET /jc/square HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 168,
+            "unitId": 1,
+            "userId": 1,
+            "type": "员工",
+            "information": "上海教超业务部:统一方便面商品号278659圣诞节大促销,对折销售,请各门店做好堆箱陈列工作",
+            "createTime": "2015-04-14 10:01:39",
+            "updateTime": "2015-04-14 10:01:39",
+            "deleteTime": null,
+            "photos": [
+                {
+                    "fileId": 177,
+                    "photoDescription": null,
+                    "thumbnailUrl": null,
+                    "url": "square/168/1428977440301.jpg"
+                },
+                {
+                    "fileId": 179,
+                    "photoDescription": null,
+                    "thumbnailUrl": null,
+                    "url": "square/168/1428977528812.jpg"
+                },
+                {
+                    "fileId": 178,
+                    "photoDescription": null,
+                    "thumbnailUrl": null,
+                    "url": "square/168/1428977517528.jpg"
+                }
+            ],
+            "name": "七宝中学教育集团员工"
+        },…
+]
+}
+```
+###修改广场信息
+http://vps1.taoware.com:8080/jc/square/update
+```
+POST /jc/square/update HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+```json
+{ "id":194, "information":"就是这么任性的打折."	}
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
+###删除广场信息
+http://vps1.taoware.com:8080/jc/square/delete?id=200
+```
+GET /jc/square/delete?id=200 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
+###输入id查找广场信息(169为id)
+http://vps1.taoware.com:8080/jc/square/169
+```
+GET /jc/square/169 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 169,
+            "unitId": 2,
+            "userId": 1,
+            "type": "员工",
+            "information": "工资已发放,请查收.",
+            "createTime": "2015-04-14 10:02:59",
+            "updateTime": "2015-04-14 10:02:59",
+            "deleteTime": null,
+            "photos": [
+                {
+                    "fileId": 180,
+                    "photoDescription": null,
+                    "thumbnailUrl": null,
+                    "url": "square/169/1428977563591.jpg"
+                }
+            ],
+            "name": "上海市七宝中学员工"
+        }
+    ]
+}
+```
+###输入userId查找广场信息(3为userId)
+http://vps1.taoware.com:8080/jc/square/userId/3
+```
+GET /jc/square/userId/3 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```Json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 172,
+            "unitId": 4,
+            "userId": 3,
+            "type": "员工",
+            "information": "门店已装修好门店已装修好.",
+            "createTime": "2015-04-14 10:05:24",
+            "updateTime": "2015-04-14 10:05:24",
+            "deleteTime": null,
+            "photos": [
+                {
+                    "fileId": 182,
+                    "photoDescription": null,
+                    "thumbnailUrl": null,
+                    "url": "square/172/1428977668767.jpg"
+                }
+            ],
+            "name": "上海市七宝xx小学员工"
+        }
+    ]
+}
+```
