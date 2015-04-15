@@ -1,32 +1,536 @@
-# user接口
+###通过多个id查找user
+http://vps1.taoware.com:8080/jc/users/ids?ids=1,2,3
+```
+GET /jc/users/ids?ids=1,2,3 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 1,
+            "avatar": {
+                "fileId": 154,
+                "photoDescription": null,
+                "thumbnailUrl": "user/1/1428565311275.jpg",
+                "url": "user/1/1428565311275.jpg"
+            },
+            "notes": "篮球",
+            "name": "斯蒂芬",
+            "mobile": "18616949668",
+            "gender": "女",
+            "location": "上海市-上海市-浦东新区",
+            "category": "外部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 2,
+                    "children": [],
+                    "name": "上海市七宝中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                    "enable": true,
+                    "category": "School"
+                },
+                {
+                    "id": 1,
+                    "children": [
+                        {
+                            "id": 4,
+                            "children": [],
+                            "name": "上海市七宝xx小学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx小学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 2,
+                            "children": [],
+                            "name": "上海市七宝中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 3,
+                            "children": [],
+                            "name": "上海七宝德怀特高级中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海七宝德怀特高级中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 5,
+                            "children": [],
+                            "name": "上海市七宝xx中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx中学",
+                            "enable": true,
+                            "category": "School"
+                        }
+                    ],
+                    "name": "七宝中学教育集团",
+                    "uriName": "上海教育集团-七宝中学教育集团",
+                    "enable": true,
+                    "category": "Group"
+                }
+            ],
+            "manager": null,
+            "role": {
+                "id": 186,
+                "role": "buyer",
+                "im": true,
+                "cloudOffice": true,
+                "contaces": true,
+                "groupAvail": true,
+                "newsCreate": false,
+                "newsAvail": true,
+                "storeCreate": false,
+                "storeAvail": true,
+                "crowdCreate": false,
+                "crowdAvail": true,
+                "infoCreate": false,
+                "infoAvail": true,
+                "purchasingCreate": false,
+                "purchasingAvail": false,
+                "staffSquareCreate": false,
+                "staffSquareAvail": true,
+                "supplierSquareCreate": false,
+                "supplierSquareAvail": true,
+                "saleInfoCreate": false,
+                "saleInfoAvail": false,
+                "staffTrainCreate": false,
+                "staffTrainAvail": true,
+                "applyForSupplier": false,
+                "audit": false,
+                "configurationAudit": false
+            }
+        },...
+    ]
+}
+```
+###通过id查找user
+http://vps1.taoware.com:8080/jc/users/id?id=2
+```
+GET /jc/users/id?id=2 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 2,
+            "avatar": {
+                "fileId": 146,
+                "photoDescription": null,
+                "thumbnailUrl": "user/2/1428559861167.jpg",
+                "url": "user/2/1428559861167.jpg"
+            },
+            "notes": "羽毛球",
+            "name": "乐福",
+            "mobile": "12584125412",
+            "gender": "男",
+            "location": "上海市-上海市-徐汇区",
+            "category": "内部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 3,
+                    "children": [],
+                    "name": "上海七宝德怀特高级中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海七宝德怀特高级中学",
+                    "enable": true,
+                    "category": "School"
+                }
+            ],
+            "manager": null,
+            "role": {
+                "id": 187,
+                "role": "supplier",
+                "im": true,
+                "cloudOffice": true,
+                "contaces": true,
+                "groupAvail": true,
+                "newsCreate": false,
+                "newsAvail": true,
+                "storeCreate": false,
+                "storeAvail": true,
+                "crowdCreate": false,
+                "crowdAvail": false,
+                "infoCreate": false,
+                "infoAvail": true,
+                "purchasingCreate": false,
+                "purchasingAvail": false,
+                "staffSquareCreate": false,
+                "staffSquareAvail": false,
+                "supplierSquareCreate": false,
+                "supplierSquareAvail": true,
+                "saleInfoCreate": false,
+                "saleInfoAvail": true,
+                "staffTrainCreate": false,
+                "staffTrainAvail": false,
+                "applyForSupplier": true,
+                "audit": false,
+                "configurationAudit": false
+            }
+        }
+    ]
+}
+```
 
-注册:(post请求)   
+###上传用户头像(189为用户id)
+http://vps1.taoware.com:8080/jc/upload/large/user/189
+```
+POST /jc/upload/large/user/189 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="c2b6e3662e604bd12fe4d9f69dd54373.jpg"
+Content-Type: image/jpeg
+
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+返回
+```json
+{
+    "fileId": 190,
+    "photoDescription": null,
+    "thumbnailUrl": null,
+    "url": "user/189/1429066658780.jpg"
+}
+```
+###修改用户头像(也可用作上传头像)
+http://vps1.taoware.com:8080/jc/users/avatar/189
+
+```
+POST /jc/users/avatar/189 HTTP/1.1
+Host: vps1.taoware.com:8080
+Cache-Control: no-cache
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+Content-Disposition: form-data; name="file"; filename="c2b6e3662e604bd12fe4d9f69dd54373.jpg"
+Content-Type: image/jpeg
+
+
+----WebKitFormBoundaryE19zNvXGzXaLvS5C
+```
+返回
+```json
+{
+    "fileId": 191,
+    "photoDescription": null,
+    "thumbnailUrl": null,
+    "url": "user/189/1429067171080.jpg"
+}
+```
+###查询所有user
+http://vps1.taoware.com:8080/jc/users
+```
+GET /jc/users HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 1,
+            "avatar": {
+                "fileId": 154,
+                "photoDescription": null,
+                "thumbnailUrl": "user/1/1428565311275.jpg",
+                "url": "user/1/1428565311275.jpg"
+            },
+            "notes": "篮球",
+            "name": "斯蒂芬",
+            "mobile": "18616949668",
+            "gender": "女",
+            "location": "上海市-上海市-浦东新区",
+            "category": "外部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 1,
+                    "children": [
+                        {
+                            "id": 5,
+                            "children": [],
+                            "name": "上海市七宝xx中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 3,
+                            "children": [],
+                            "name": "上海七宝德怀特高级中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海七宝德怀特高级中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 4,
+                            "children": [],
+                            "name": "上海市七宝xx小学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx小学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 2,
+                            "children": [],
+                            "name": "上海市七宝中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                            "enable": true,
+                            "category": "School"
+                        }
+                    ],
+                    "name": "七宝中学教育集团",
+                    "uriName": "上海教育集团-七宝中学教育集团",
+                    "enable": true,
+                    "category": "Group"
+                },
+                {
+                    "id": 2,
+                    "children": [],
+                    "name": "上海市七宝中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                    "enable": true,
+                    "category": "School"
+                }
+            ],
+            "manager": null,
+            "role": {
+                "id": 186,
+                "role": "buyer",
+                "im": true,
+                "cloudOffice": true,
+                "contaces": true,
+                "groupAvail": true,
+                "newsCreate": false,
+                "newsAvail": true,
+                "storeCreate": false,
+                "storeAvail": true,
+                "crowdCreate": false,
+                "crowdAvail": true,
+                "infoCreate": false,
+                "infoAvail": true,
+                "purchasingCreate": false,
+                "purchasingAvail": false,
+                "staffSquareCreate": false,
+                "staffSquareAvail": true,
+                "supplierSquareCreate": false,
+                "supplierSquareAvail": true,
+                "saleInfoCreate": false,
+                "saleInfoAvail": false,
+                "staffTrainCreate": false,
+                "staffTrainAvail": true,
+                "applyForSupplier": false,
+                "audit": false,
+                "configurationAudit": false
+            }
+        },…
+]
+}
+```
+
+###注册 
 	http://vps1.taoware.com:8080/jc/users   
 	示例:   
-	{   
-	  "name":"朗多",   
-	  "gender":"男",   
-	  "category":"供应商",   
-	  "position":"店长",   
-	  "location":"上海市-上海市-徐汇区",   
-	  "address":"乐山路33号",   
-	  "mobile":"18616949999",   
-	  "plainPassword":"123456a",   
-	  "notes":"这里是备注这里是备注这里是备注"   
-	}   
-登录:(get请求)   
+```
+POST /jc/users HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+```json
+{ "name":"朗多11", "gender":"男", "category":"供应商", "position":"店长", "location":"上海市-上海市-徐汇区", "address":"乐山路33号", "mobile":"18616949999", "plainPassword":"123456a", "notes":"这里是备注这里是备注这里是备注" } 
+```
+返回
+```json
+{
+    "msg": "注册成功",
+    "results": null
+}
+```
+
+###登录 
 	http://vps1.taoware.com:8080/jc/users/login?mobile=18616949668&plainPassword=123456a   
-上传头像(修改头像)(post请求)   
-	http://vps1.taoware.com:8080/jc/users/avatar/1   
-	1为用户id   
-查询指定id用户:(get请求)   
-	http://vps1.taoware.com:8080/jc/users/id?id=1   
-通过id数列查询用户:(get请求)   
-	http://vps1.taoware.com:8080/jc/users/ids?ids=1,2,3   
+```
+GET /jc/users/login?mobile=18616949668&plainPassword=123456abc HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+登录成功返回
+```json
+{
+    "msg": "登录成功.",
+    "results": [
+        {
+            "id": 1,
+            "avatar": {
+                "fileId": 154,
+                "photoDescription": null,
+                "thumbnailUrl": "user/1/1428565311275.jpg",
+                "url": "user/1/1428565311275.jpg"
+            },
+            "notes": "篮球",
+            "name": "斯蒂芬",
+            "mobile": "18616949668",
+            "gender": "女",
+            "location": "上海市-上海市-浦东新区",
+            "category": "外部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 2,
+                    "children": [],
+                    "name": "上海市七宝中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                    "enable": true,
+                    "category": "School"
+                },
+                {
+                    "id": 1,
+                    "children": [
+                        {
+                            "id": 2,
+                            "children": [],
+                            "name": "上海市七宝中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 3,
+                            "children": [],
+                            "name": "上海七宝德怀特高级中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海七宝德怀特高级中学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 4,
+                            "children": [],
+                            "name": "上海市七宝xx小学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx小学",
+                            "enable": true,
+                            "category": "School"
+                        },
+                        {
+                            "id": 5,
+                            "children": [],
+                            "name": "上海市七宝xx中学",
+                            "uriName": "上海教育集团-七宝中学教育集团-上海市七宝xx中学",
+                            "enable": true,
+                            "category": "School"
+                        }
+                    ],
+                    "name": "七宝中学教育集团",
+                    "uriName": "上海教育集团-七宝中学教育集团",
+                    "enable": true,
+                    "category": "Group"
+                }
+            ],
+            "manager": null,
+            "role": {
+                "id": 186,
+                "role": "buyer",
+                "im": true,
+                "cloudOffice": true,
+                "contaces": true,
+                "groupAvail": true,
+                "newsCreate": false,
+                "newsAvail": true,
+                "storeCreate": false,
+                "storeAvail": true,
+                "crowdCreate": false,
+                "crowdAvail": true,
+                "infoCreate": false,
+                "infoAvail": true,
+                "purchasingCreate": false,
+                "purchasingAvail": false,
+                "staffSquareCreate": false,
+                "staffSquareAvail": true,
+                "supplierSquareCreate": false,
+                "supplierSquareAvail": true,
+                "saleInfoCreate": false,
+                "saleInfoAvail": false,
+                "staffTrainCreate": false,
+                "staffTrainAvail": true,
+                "applyForSupplier": false,
+                "audit": false,
+                "configurationAudit": false
+            }
+        }
+    ]
+}
+```
+密码错误返回
+```json
+{
+    "msg": "密码错误",
+    "results": null
+}
+```
+用户不存在返回
+```json
+{
+    "msg": "用户名不存在.",
+    "results": null
+}
+```
+###删除用户
+http://vps1.taoware.com:8080/jc/users/delete?id=189
+```
+GET /jc/users/delete?id=189 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+```json
+{
+    "msg": "ok",
+"results":null
+}
+```
 修改用户密码:(post请求)   
 	http://vps1.taoware.com:8080/jc/users/password/1   
-	示例:   
-		{   
-		  "oldPassword":"123456a",   
-		  "password":"123456abc"   
-		}   
+```
+POST /jc/users/password/1 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+
+{ "oldPassword":"123456abc", "password":"123456abc" } 
+```
+成功返回
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
+失败返回
+```json
+{
+    "msg": "原密码错误",
+    "results": null
+}
+```
