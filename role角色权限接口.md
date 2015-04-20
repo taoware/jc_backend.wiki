@@ -1,3 +1,18 @@
+###赋予用户对应角色(193为userId,1为roleId)
+http://vps1.taoware.com:8080/jc/users/role/193/1
+```
+GET /jc/users/role/193/1 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
 ###新建权限:
 http://vps1.taoware.com:8080/jc/role  
 ```
