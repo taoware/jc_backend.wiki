@@ -348,7 +348,7 @@ Cache-Control: no-cache
 }
 ```
 
-###注册 
+###注册(同时注册环信帐号) 
 	http://vps1.taoware.com:8080/jc/users   
 	示例:   
 ```
