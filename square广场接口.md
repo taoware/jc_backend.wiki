@@ -7,7 +7,7 @@ Content-Type: application/json
 Cache-Control: no-cache
 ```
 ```json
-{ "information":"就是这么任性的打折."	}
+{ "information":"就是这么任性的打折.","type":"供应商"	}
 ```
 返回:
 ```json
@@ -17,7 +17,7 @@ Cache-Control: no-cache
 }
 ```
 ###查询所有广场信息
-http://vps1.taoware.com:8080/jc/square
+http://vps1.taoware.com:8080/jc/square?userId=1
 ```
 GET /jc/square HTTP/1.1
 Host: vps1.taoware.com:8080
