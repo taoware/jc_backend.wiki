@@ -1,6 +1,6 @@
 ###查询咨询信息(可按类型查询,listshow, slideshow)
 查询所有咨询:   
-http://vps1.taoware.com:8080/jc/news   
+http://vps1.taoware.com:8080/jc/news?userId=1   
 ```
 GET /jc/news HTTP/1.1
 Host: vps1.taoware.com:8080
@@ -8,7 +8,7 @@ Content-Type: application/json
 Cache-Control: no-cache
 ```
 查询type为listshow的咨询:   
-http://vps1.taoware.com:8080/jc/news?type=listshow
+http://vps1.taoware.com:8080/jc/news?type=listshow&userId=1
 ```
 GET /jc/news?type=listshow HTTP/1.1
 Host: vps1.taoware.com:8080
@@ -16,7 +16,7 @@ Content-Type: application/json
 Cache-Control: no-cache
 ```
 查询type为slideshow的咨询   
-http://vps1.taoware.com:8080/jc/news?type=slideshow
+http://vps1.taoware.com:8080/jc/news?type=slideshow&userId=1
 
 ```
 GET /jc/news?type=slideshow HTTP/1.1
@@ -69,7 +69,7 @@ Cache-Control: no-cache
 }
 ```
 ###新建一条资讯
-http://vps1.taoware.com:8080/jc/news
+http://vps1.taoware.com:8080/jc/news?userId=1
 ```
 POST /jc/news HTTP/1.1
 Host: vps1.taoware.com:8080
@@ -87,7 +87,7 @@ Cache-Control: no-cache
 }
 ```
 ###输入时间,列出该时间之后的资讯
-http://vps1.taoware.com:8080/jc/news/lastUpdated?queryTime=2015-1-1
+http://vps1.taoware.com:8080/jc/news/lastUpdated?queryTime=2015-1-1&userId=1
 ```
 GET /jc/news/lastUpdated?queryTime=2015-1-1 HTTP/1.1
 Host: vps1.taoware.com:8080
