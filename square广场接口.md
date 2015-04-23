@@ -1,3 +1,71 @@
+###通过userId和unitId查找广场
+```
+http://vps1.taoware.com:8080/jc/square/1/1
+GET /jc/square/1/1 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 168,
+            "type": "供应商",
+            "information": "上海教超业务部:统一方便面商品号278659圣诞节大促销,对折销售,请各门店做好堆箱陈列工作",
+            "createTime": "2015-04-14 10:01:39",
+            "updateTime": "2015-04-14 10:01:39",
+            "deleteTime": null,
+            "photos": null,
+            "unit": {
+                "id": 1,
+                "name": "七宝中学教育集团",
+                "uriName": "上海教育集团-七宝中学教育集团",
+                "enable": true,
+                "category": "Group"
+            },
+            "user": {
+                "id": 1,
+                "avatar": null,
+                "notes": "篮球",
+                "code": "zhang",
+                "name": "斯蒂芬",
+                "mobile": "18616949668",
+                "gender": "女",
+                "location": "上海市-上海市-浦东新区",
+                "category": "外部",
+                "position": "员工",
+                "address": "燕郊",
+                "units": [
+                    {
+                        "id": 1,
+                        "name": "七宝中学教育集团",
+                        "uriName": "上海教育集团-七宝中学教育集团",
+                        "enable": true,
+                        "category": "Group"
+                    },
+                    {
+                        "id": 2,
+                        "name": "上海市七宝中学",
+                        "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                        "enable": true,
+                        "category": "School"
+                    }
+                ],
+                "permissions": [],
+                "manager": null,
+                "im": {
+                    "id": 1,
+                    "username": "18616949668a",
+                    "password": "123456a"
+                }
+            }
+        }
+    ]
+}
+```
 ###新建广场(/{userId}/{unitId})
 http://vps1.taoware.com:8080/jc/square/2/3
 ```
