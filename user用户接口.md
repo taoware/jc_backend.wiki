@@ -1,3 +1,21 @@
+###忘记密码
+http://vps1.taoware.com:8080/jc/users/forgetPass/1
+```
+POST /jc/users/forgetPass/1 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+```json
+{ "password":"123456a" }
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
 ###通过多个id查找user
 http://vps1.taoware.com:8080/jc/users/ids?ids=1,2,3
 ```
