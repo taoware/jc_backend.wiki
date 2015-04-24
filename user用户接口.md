@@ -1,5 +1,18 @@
 ###用户审核通过
-
+```
+http://vps1.taoware.com:8080/jc/users/audit/2
+GET /jc/users/audit/2 HTTP/1.1
+Host: vps1.taoware.com:8080
+Content-Type: application/json
+Cache-Control: no-cache
+```
+返回:
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
 ###忘记密码(1为userId)
 http://vps1.taoware.com:8080/jc/users/forgetPass/1
 ```
