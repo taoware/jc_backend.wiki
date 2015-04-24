@@ -1,4 +1,4 @@
-###忘记密码
+###忘记密码(1为userId)
 http://vps1.taoware.com:8080/jc/users/forgetPass/1
 ```
 POST /jc/users/forgetPass/1 HTTP/1.1
