@@ -1,6 +1,8 @@
 ###通过userId和unitId查找广场
+http://vps1.taoware.com:8080/jc/square/1/1   
+说明:   
+url中第一个1为userId,第二个1为unitId   
 ```
-http://vps1.taoware.com:8080/jc/square/1/1
 GET /jc/square/1/1 HTTP/1.1
 Host: vps1.taoware.com:8080
 Content-Type: application/json
