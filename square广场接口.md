@@ -71,18 +71,16 @@ Cache-Control: no-cache
 ###新建广场(/{userId}/{unitId})
 url:   
 http://vps1.taoware.com:8080/jc/square/{userId}/{unitId}    
-```
 请求方式:POST,并且采用multipart/form-data编码方式   
 URL params:无   
 请求参数:   
-information(必选) 类型:String 说明:广场消息文本   
-type(必选) 类型:String 说明:广场类型(只有:供应商,员工,联采.)   
-file1 类型:file 说明:图片1   
-file2 类型:file 说明:图片2   
-file3 类型:file 说明:图片3   
-.   
-.(最多到file9)   
-```
+
+| 参数名      | 是否必填  | 类型  |说明   |
+|:-------------:|:-------------:|:-----:|:-----:|
+| information   | true | String  |广场消息文本|
+| type          | true      |   String |广场类型(只有:供应商,员工,联采.)|
+| file1          | false      |    file    |   图片1|
+
 返回:   
 ```json
 {
