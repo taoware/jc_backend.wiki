@@ -69,68 +69,56 @@ Cache-Control: no-cache
 }
 ```
 ###新建广场(/{userId}/{unitId})
-http://vps1.taoware.com:8080/jc/square/2/3
+url:   
+http://vps1.taoware.com:8080/jc/square/{userId}/{unitId}    
 ```
-POST /jc/square/2/3 HTTP/1.1
-Host: vps1.taoware.com:8080
-Content-Type: application/json
-Cache-Control: no-cache
+请求方式:POST,并且采用multipart/form-data编码方式   
+URL params:无   
+请求参数:   
+information(必选) 类型:String 说明:广场消息文本   
+type(必选) 类型:String 说明:广场类型(只有:供应商,员工,联采.)   
+file1 类型:file 说明:图片1   
+file2 类型:file 说明:图片2   
+file3 类型:file 说明:图片3   
+.   
+.(最多到file9)   
 ```
-```json
-{ "information":"就是这么任性的打折.","type":"供应商"	}
-```
-返回:
-```json
-{
-    "msg": "ok",
-    "results": null
-}
-```
-###查询所有广场信息
-http://vps1.taoware.com:8080/jc/square?userId=1
-```
-GET /jc/square HTTP/1.1
-Host: vps1.taoware.com:8080
-Content-Type: application/json
-Cache-Control: no-cache
-```
-返回:
+返回:   
 ```json
 {
     "msg": "ok",
     "results": [
         {
-            "id": 168,
-            "unitId": 1,
-            "userId": 1,
-            "type": "员工",
-            "information": "上海教超业务部:统一方便面商品号278659圣诞节大促销,对折销售,请各门店做好堆箱陈列工作",
-            "createTime": "2015-04-14 10:01:39",
-            "updateTime": "2015-04-14 10:01:39",
+            "id": 333,
+            "type": "供应商",
+            "information": "防守对方的手aaaa",
+            "createTime": "2015-04-29 14:19:45",
+            "updateTime": "2015-04-29 14:19:45",
             "deleteTime": null,
             "photos": [
                 {
-                    "fileId": 177,
+                    "fileId": 335,
                     "photoDescription": null,
-                    "thumbnailUrl": null,
-                    "url": "square/168/1428977440301.jpg"
+                    "thumbnailUrl": "square/333/1430288385847.jpg",
+                    "url": "square/333/1430288385847.jpg"
                 },
                 {
-                    "fileId": 179,
+                    "fileId": 334,
                     "photoDescription": null,
-                    "thumbnailUrl": null,
-                    "url": "square/168/1428977528812.jpg"
+                    "thumbnailUrl": "square/333/1430288385837.jpeg",
+                    "url": "square/333/1430288385837.jpeg"
                 },
                 {
-                    "fileId": 178,
+                    "fileId": 336,
                     "photoDescription": null,
-                    "thumbnailUrl": null,
-                    "url": "square/168/1428977517528.jpg"
+                    "thumbnailUrl": "square/333/1430288385850.jpeg",
+                    "url": "square/333/1430288385850.jpeg"
                 }
             ],
-            "name": "七宝中学教育集团员工"
-        },…
-]
+            "unit": null,
+            "user": null
+        }
+    ]
 }
 ```
 ###修改广场信息
