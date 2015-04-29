@@ -1,3 +1,96 @@
+###通过环信ids(单个,多个)查找用户信息
+url:   
+http://vps1.taoware.com:8080/jc/users/imIds?imIds={imid},{imid},{imid}   
+请求方式:GET   
+URl params:imids   
+Headers:无   
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 1,
+            "audit": true,
+            "avatar": {
+                "fileId": 213,
+                "photoDescription": null,
+                "thumbnailUrl": "user/1/1429087768062.JPG",
+                "url": "user/1/1429087768062.JPG"
+            },
+            "notes": "篮球",
+            "code": "zhang",
+            "name": "斯蒂芬",
+            "mobile": "18616949668",
+            "gender": "女",
+            "location": "上海市-上海市-浦东新区",
+            "category": "外部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 1,
+                    "name": "七宝中学教育集团",
+                    "uriName": "上海教育集团-七宝中学教育集团",
+                    "enable": true,
+                    "category": "Group"
+                },
+                {
+                    "id": 2,
+                    "name": "上海市七宝中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                    "enable": true,
+                    "category": "School"
+                }
+            ],
+            "permissions": [
+                {
+                    "id": 8,
+                    "perName": "storeAvail"
+                },
+                {
+                    "id": 4,
+                    "perName": "groupAvail"
+                },
+                {
+                    "id": 2,
+                    "perName": "cloudOffice"
+                },
+                {
+                    "id": 6,
+                    "perName": "newsAvail"
+                },
+                {
+                    "id": 3,
+                    "perName": "contacts"
+                },
+                {
+                    "id": 16,
+                    "perName": "staffSquareAvail"
+                },
+                {
+                    "id": 22,
+                    "perName": "staffTrainAvail"
+                },
+                {
+                    "id": 12,
+                    "perName": "infoAvail"
+                },
+                {
+                    "id": 1,
+                    "perName": "im"
+                }
+            ],
+            "manager": null,
+            "im": {
+                "id": 1,
+                "username": "18616949668a",
+                "password": "123456a"
+            }
+        },...
+    ]
+}
+```
 ###用户审核通过
 ```
 http://vps1.taoware.com:8080/jc/users/audit/2
