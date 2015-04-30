@@ -1,3 +1,152 @@
+###通过手机查找用户
+url:   
+http://vps1.taoware.com:8080/jc/users/mobile   
+请求方式:GET   
+URL params:mobile(手机号)   
+返回:
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 274,
+            "audit": false,
+            "avatar": {
+                "fileId": 320,
+                "photoDescription": null,
+                "thumbnailUrl": "user/274/1430119115770.jpg",
+                "url": "user/274/1430119115770.jpg"
+            },
+            "notes": "这里是备注这里是备注这里是备注",
+            "code": "18688888888",
+            "name": "huang",
+            "mobile": "18688888888",
+            "gender": "男",
+            "location": "上海市-上海市-徐汇区",
+            "category": "供应商",
+            "position": "店长",
+            "address": "乐山路33号",
+            "units": [
+                {
+                    "id": 8,
+                    "name": "上海徐家汇xx高级中学",
+                    "uriName": "上海教育集团-上海徐汇教育集团-上海徐家汇xx高级中学",
+                    "enable": true,
+                    "category": "School"
+                }
+            ],
+            "permissions": [
+                {
+                    "id": 23,
+                    "perName": "applyForSupplier"
+                },
+                {
+                    "id": 8,
+                    "perName": "storeAvail"
+                },
+                {
+                    "id": 18,
+                    "perName": "supplierSquareAvail"
+                },
+                {
+                    "id": 14,
+                    "perName": "purchasingAvail"
+                },
+                {
+                    "id": 19,
+                    "perName": "saleInfoCreate"
+                },
+                {
+                    "id": 3,
+                    "perName": "contacts"
+                },
+                {
+                    "id": 21,
+                    "perName": "staffTrainCreate"
+                },
+                {
+                    "id": 16,
+                    "perName": "staffSquareAvail"
+                },
+                {
+                    "id": 7,
+                    "perName": "storeCreate"
+                },
+                {
+                    "id": 1,
+                    "perName": "im"
+                },
+                {
+                    "id": 15,
+                    "perName": "staffSquareCreate"
+                },
+                {
+                    "id": 20,
+                    "perName": "saleInfoAvail"
+                },
+                {
+                    "id": 2,
+                    "perName": "cloudOffice"
+                },
+                {
+                    "id": 9,
+                    "perName": "crowdCreate"
+                },
+                {
+                    "id": 17,
+                    "perName": "supplierSquareCreate"
+                },
+                {
+                    "id": 11,
+                    "perName": "infoCreate"
+                },
+                {
+                    "id": 24,
+                    "perName": "audit"
+                },
+                {
+                    "id": 13,
+                    "perName": "purchasingCreate"
+                },
+                {
+                    "id": 5,
+                    "perName": "newsCreate"
+                },
+                {
+                    "id": 12,
+                    "perName": "infoAvail"
+                },
+                {
+                    "id": 6,
+                    "perName": "newsAvail"
+                },
+                {
+                    "id": 10,
+                    "perName": "crowdAvail"
+                },
+                {
+                    "id": 25,
+                    "perName": "configurationAudit"
+                },
+                {
+                    "id": 22,
+                    "perName": "staffTrainAvail"
+                },
+                {
+                    "id": 4,
+                    "perName": "groupAvail"
+                }
+            ],
+            "manager": null,
+            "im": {
+                "id": 273,
+                "username": "88888818688",
+                "password": "123456a"
+            }
+        }
+    ]
+}
+```
 ###通过环信ids(单个,多个)查找用户信息
 url:   
 http://vps1.taoware.com:8080/jc/users/imIds?imIds={imid},{imid},{imid}   
