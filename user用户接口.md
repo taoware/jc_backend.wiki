@@ -1,3 +1,4 @@
+[通过环信ids(单个,多个)查找用户信息](#test)
 ###通过手机查找用户
 url:   
 http://vps1.taoware.com:8080/jc/users/mobile   
@@ -147,7 +148,7 @@ URL params:mobile(手机号)
     ]
 }
 ```
-###通过环信ids(单个,多个)查找用户信息
+<h2 id="test">通过环信ids(单个,多个)查找用户信息</h2>
 url:   
 http://vps1.taoware.com:8080/jc/users/imIds?imIds={imid},{imid},{imid}   
 请求方式:GET   
