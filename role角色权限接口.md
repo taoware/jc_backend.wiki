@@ -1,3 +1,5 @@
+ [测试](role角色权限接口/#修改角色名以及权限)
+
 ###新建角色并赋予权限
 http://vps1.taoware.com:8080/jc/role?pIds=1,2,3,4
 pIds对应的数字为权限对应的id
