@@ -1,4 +1,3 @@
-[通过环信ids(单个,多个)查找用户信息](#test)
 ###通过手机查找用户
 url:   
 http://vps1.taoware.com:8080/jc/users/mobile   
