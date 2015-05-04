@@ -1,3 +1,86 @@
+* [通过环信用户名查找对应的user信息](user用户接口/#通过环信用户名查找对应的user信息)
+###通过环信用户名查找对应的user信息
+url:   
+http://vps1.taoware.com:8080/jc/users   
+请求方式:get   
+URL params:imUsernames   
+示例:   
+http://vps1.taoware.com:8080/jc/users?imUsernames=18616949668a,12584125412a   
+返回:   
+```json
+{
+    "msg": "ok",
+    "results": [
+        {
+            "id": 1,
+            "audit": true,
+            "avatar": null,
+            "notes": "篮球",
+            "code": "zhang",
+            "name": "斯蒂芬",
+            "mobile": "18616949668",
+            "gender": "女",
+            "location": "上海市-上海市-浦东新区",
+            "category": "外部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 2,
+                    "name": "上海市七宝中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海市七宝中学",
+                    "enable": true,
+                    "category": "School"
+                },
+                {
+                    "id": 1,
+                    "name": "七宝中学教育集团",
+                    "uriName": "上海教育集团-七宝中学教育集团",
+                    "enable": true,
+                    "category": "Group"
+                }
+            ],
+            "permissions": [],
+            "manager": null,
+            "im": {
+                "id": 1,
+                "username": "18616949668a",
+                "password": "123456a"
+            }
+        },
+        {
+            "id": 2,
+            "audit": true,
+            "avatar": null,
+            "notes": "羽毛球",
+            "code": "dj",
+            "name": "乐福",
+            "mobile": "12584125412",
+            "gender": "男",
+            "location": "上海市-上海市-徐汇区",
+            "category": "内部",
+            "position": "员工",
+            "address": "燕郊",
+            "units": [
+                {
+                    "id": 3,
+                    "name": "上海七宝德怀特高级中学",
+                    "uriName": "上海教育集团-七宝中学教育集团-上海七宝德怀特高级中学",
+                    "enable": true,
+                    "category": "School"
+                }
+            ],
+            "permissions": [],
+            "manager": null,
+            "im": {
+                "id": 2,
+                "username": "12584125412a",
+                "password": "123456a"
+            }
+        }
+    ]
+}
+```
 ###通过手机查找用户
 url:   
 http://vps1.taoware.com:8080/jc/users/mobile   
