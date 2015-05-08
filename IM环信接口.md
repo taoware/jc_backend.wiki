@@ -1,16 +1,15 @@
 ###创建环信群组
-url示例:  
-``` 
-http://vps1.taoware.com:8080/jc/im/chatgroups
-POST /jc/im/chatgroups HTTP/1.1
-Host: vps1.taoware.com:8080
-Content-Type: application/json
-Cache-Control: no-cache
-```
+**url:**   
+http://vps1.taoware.com:8080/jc/im/chatgroups   
+**请求方式:**     
+POST   
+**Header:**   
+Content-Type:application/json   
+**RAW示例:**   
 ```json
 { "groupname":"测试群组03", "desc":"测试群组03", "pub":true, "maxusers":300, "approval":true, "userId":2, "memberIds":"3,4" }
 ```
-说明:  
+**说明:**  
 ```
 groupname;// 群组名称
 desc;// 群组描述
