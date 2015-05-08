@@ -1,3 +1,6 @@
+###快捷导航:   
+* [创建环信群组](IM环信接口/#创建环信群组)   
+
 ###创建环信群组
 **url:**   
 http://vps1.taoware.com:8080/jc/im/chatgroups   
