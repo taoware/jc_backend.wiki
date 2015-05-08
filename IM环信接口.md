@@ -19,7 +19,7 @@ approval;// 加入公开群是否需要批准
 userId;// 群组的管理员的userId
 memberIds;// 群组成员
 ```
-返回:   
+**返回:**   
 ```json
 {
     "msg": "ok",
