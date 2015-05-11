@@ -3,6 +3,7 @@
 * [根据展示类型查询咨询](news资讯接口1.1/#根据展示类型查询咨询)  
 * [查询该时间之后添加的资讯](news资讯接口1.1/#查询该时间之后添加的资讯)  
 * [根据资讯id查找资讯](news资讯接口1.1/#根据资讯id查找资讯)  
+* [删除咨询](news资讯接口1.1/#删除咨询)  
 
 ###查询该用户可见资讯  
 **url:**   
@@ -46,6 +47,7 @@ userId:用户id.
 id:资讯id.   
 **示例url:**   
 http://vps1.taoware.com:8080/jc/news?userId=532&id=689   
+   
 ###新建咨询
 **url:**   
 http://vps1.taoware.com:8080/jc/news   
@@ -57,3 +59,24 @@ POST
 form-data   
 **参数:**   
 
+| 参数名      | 是否必填  | 类型  |说明   |
+|:-------------:|:-------------:|:-----:|:-----:|
+|summary|true|String|副标题|
+|title|true|String|标题|
+|address|true|Stirng|地址|
+|content|true|Stirng|正文|
+|type|true|Stirng|展示类型(listshow,slideshow)|
+|userId|true|Long|发布用户id|
+|photoDescription|true|String|图片描述|
+|file|false|file|图片|
+   
+###删除咨询
+**url:**   
+http://vps1.taoware.com:8080/jc/news/{id}
+**请求方式:**   
+DELETE   
+**url params:**   
+无.   
+**示例url:**   
+http://vps1.taoware.com:8080/jc/news/521
+   
