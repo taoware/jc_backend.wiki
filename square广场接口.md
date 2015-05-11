@@ -1,5 +1,5 @@
 ###通过userId和unitId查找广场
-http://vps1.taoware.com:8080/jc/square/1/1   
+http://vps1.taoware.com:8080/jc/square?userId={userId}&unitId={unitId}   
 说明:   
 url中第一个1为userId,第二个1为unitId   
 ```
