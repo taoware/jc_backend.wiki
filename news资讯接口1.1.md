@@ -56,8 +56,4 @@ POST
 **数据提交方式:**   
 form-data   
 **参数:**   
-| 参数名      | 是否必填  | 类型  |说明   |
-|:-------------:|:-------------:|:-----:|:-----:|
-| summary       | true          | String  |副标题|
-| title         | true          |   String |标题|
-| file1         | false         |    file    |   图片1|
+
