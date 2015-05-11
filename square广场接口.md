@@ -68,9 +68,9 @@ Cache-Control: no-cache
     ]
 }
 ```
-###新建广场(/{userId}/{unitId})
+###新建广场
 url:   
-http://vps1.taoware.com:8080/jc/square/{userId}/{unitId}    
+http://vps1.taoware.com:8080/jc//user/{userId}/unit/{unitId}    
 请求方式:POST,并且采用multipart/form-data编码方式   
 URL params:无   
 请求参数:   
@@ -80,7 +80,8 @@ URL params:无
 | information   | true | String  |广场消息文本|
 | type          | true      |   String |广场类型(只有:供应商,员工,联采.)|
 | file1          | false      |    file    |   图片1|
-
+| file2          | false      |    file    |   图片2|
+|...        |      |       |   |
 返回:   
 ```json
 {
