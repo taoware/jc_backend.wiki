@@ -46,3 +46,13 @@ userId:用户id.
 id:资讯id.   
 **示例url:**   
 http://vps1.taoware.com:8080/jc/news?userId=532&id=689   
+###新建咨询
+**url:**   
+http://vps1.taoware.com:8080/jc/news   
+**请求方式:**   
+POST   
+**url params:**   
+无.   
+**数据提交方式:**   
+form-data   
+**参数:**   
