@@ -64,13 +64,13 @@ form-data
 
 | 参数名      | 是否必填  | 类型  |说明   |
 |:-------------:|:-------------:|:-----:|:-----:|
-|summary|true|String|副标题|
+|summary|false|String|副标题|
 |title|true|String|标题|
 |address|true|Stirng|地址|
 |content|true|Stirng|正文|
 |type|true|Stirng|展示类型(listshow,slideshow)|
 |userId|true|Long|发布用户id|
-|photoDescription|true|String|图片描述|
+|photoDescription|false|String|图片描述|
 |file|false|file|图片|
    
 ###删除咨询
