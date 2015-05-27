@@ -1,5 +1,6 @@
 ###快捷导航:   
 * [创建环信群组](IM环信接口/#创建环信群组)   
+* [组减人](IM环信接口/#组减人)  
 
 ###创建环信群组
 **url:**   
@@ -22,6 +23,22 @@ approval;// 加入公开群是否需要批准
 userId;// 群组的管理员的userId
 memberIds;// 群组成员
 ```
+**返回:**   
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
+###组减人   
+**url:**   
+http://vps1.taoware.com:8080/jc/im/chatgroups/1432267101382987/users/3   
+**请求方式:**     
+DELETE   
+**Header:**   
+Content-Type:application/json   
+**RAW:**   
+无   
 **返回:**   
 ```json
 {
