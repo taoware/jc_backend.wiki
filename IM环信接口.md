@@ -32,7 +32,10 @@ memberIds;// 群组成员
 ```
 ###组减人   
 **url:**   
-http://vps1.taoware.com:8080/jc/im/chatgroups/1432267101382987/users/3   
+http://vps1.taoware.com:8080/jc/im/chatgroups/{groupId}/users/{userId}   
+**说明:**  
+groupId:环信组id   
+userId:要删除的用户id   
 **请求方式:**     
 DELETE   
 **Header:**   
