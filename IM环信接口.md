@@ -1,7 +1,8 @@
 ###快捷导航:   
 * [创建环信群组](IM环信接口/#创建环信群组)   
-* [组减人](IM环信接口/#组减人)  
+* [组减人(单个)](IM环信接口/#组减人(单个))  
 * [查询所有组极其详细信息](IM环信接口/#查询所有组极其详细信息)  
+* [组加人(多个)](IM环信接口/#组加人(多个))  
 
 ###创建环信群组
 **url:**   
@@ -31,7 +32,7 @@ memberIds;// 群组成员
     "results": null
 }
 ```
-###组减人   
+###组减人(单个)  
 **url:**   
 http://vps1.taoware.com:8080/jc/im/chatgroups/{groupId}/users/{userId}   
 **说明:**  
@@ -57,4 +58,21 @@ http://vps1.taoware.com:8080/jc/im/chatgroups
 GET   
 **Header:**   
 无   
-   
+###组加人(多个)   
+**url:**   
+http://vps1.taoware.com:8080/jc/im/chatgroups/{groupId}/imUsers
+**说明:**  
+groupId:环信组id   
+**请求方式:**     
+POST   
+**Header:**   
+Content-Type:application/json   
+**RAW示例:**   
+{"userIds":"2,3"}   
+**返回:**   
+```json
+{
+    "msg": "ok",
+    "results": null
+}
+```
