@@ -1,6 +1,7 @@
 ###快捷导航:   
 * [创建环信群组](IM环信接口/#创建环信群组)   
 * [组减人](IM环信接口/#组减人)  
+* [查询所有组极其详细信息](IM环信接口/#查询所有组极其详细信息)  
 
 ###创建环信群组
 **url:**   
@@ -49,3 +50,11 @@ Content-Type:application/json
     "results": null
 }
 ```
+###查询所有组极其详细信息   
+**url:**   
+http://vps1.taoware.com:8080/jc/im/chatgroups   
+**请求方式:**     
+GET   
+**Header:**   
+无   
+   
